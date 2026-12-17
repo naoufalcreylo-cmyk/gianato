@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero": {
@@ -23,13 +32,13 @@
         "enabled": true,
         "image": "shopify://shop_images/9daa76c8-a99f-4a29-b1b4-61bf1b5af530.png",
         "image_alt": "Bottines chelsea GIANATO en cuir noir et marron",
-        "eyebrow": "Offre exceptionnelle",
-        "title": "Happy Friday",
-        "rate": "Jusqu’à −70 %",
+        "eyebrow": "Fin de saison",
+        "title": "Soldes d’hiver",
+        "rate": "Jusqu’à −60 %",
         "text": "Sur une sélection de souliers, dans la limite des pointures disponibles.",
         "collection": "happy-friday-2026",
         "url": "",
-        "cta_label": "Découvrir l’offre"
+        "cta_label": "Découvrir les soldes"
       }
     },
     "business": {

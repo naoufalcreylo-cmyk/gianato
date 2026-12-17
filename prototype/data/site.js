@@ -76,7 +76,7 @@ window.GIANATO_SITE = {
     rate: 'Jusqu’à −60 %',
     text: 'Sur une sélection de souliers, dans la limite des pointures disponibles.',
     cta: ['Découvrir les soldes', 'collection.html?c=happy-friday-2026'],
-    image: 'img:sale-autumn',   // composed from real packshots (tools/sale-visual.html)
+    image: 'img:sale-winter',   // real SoftHome photo 30.png, wall extended to 4:3 (tools/winter-visual.js)
   },
   hero: {
     eyebrow: 'Maison de souliers',
